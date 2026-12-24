@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Raw local archives & duplicate root assets (app reads from public/)
+/*.zip
+/1.jpeg
+/audio.jpg
+/audio_helloguys.ogg
+/clip.mp4
+/cursor.jpg
+/pragya.png

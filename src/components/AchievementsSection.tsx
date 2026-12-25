@@ -67,7 +67,7 @@ const MILESTONES: MilestoneEntry[] = [
 const SUPPORTING_ACTIVITIES = [
   { number: '01', title: 'Artive', detail: 'Content Lead' },
   { number: '02', title: 'Clutch', detail: 'Content Lead' },
-  { number: '03', title: 'CACS', detail: 'Junior Executive' },
+  { number: '03', title: 'CACS', detail: 'Junior Executive (one year)' },
   { number: '04', title: 'NCC', detail: "'A' Certificate" },
   { number: '05', title: 'Scouts & Guides', detail: 'Rajya Puraskar' },
 ];
